@@ -1,17 +1,23 @@
 {
- "scraped_at": "2026-11-23",
- "changed_at": "2026-11-23",
- "dar_pages": 120,
+ "scraped_at": "2026-11-30",
+ "changed_at": "2026-11-30",
+ "dar_pages": 125,
  "wasalt_listings": 60000,
  "wasalt_catalog_docs": 13,
  "wasalt_manual_docs": 9,
- "carried_over": 0,
- "carried_since": {},
- "content_hash": "ca0acf0809ac81ebbf78c0d6a97994dbe1dd2b356fc5ee3a5d6eb2d8b55b8bc9",
+ "carried_over": 5,
+ "carried_since": {
+  "https://darglobal.co.uk": "2026-11-30",
+  "https://darglobal.co.uk/about": "2026-11-30",
+  "https://darglobal.co.uk/projects": "2026-11-30",
+  "https://darglobal.co.uk/press": "2026-11-30",
+  "https://darglobal.co.uk/why-invest": "2026-11-30"
+ },
+ "content_hash": "ac92531c6a1d307857c823784c8aceb544be3787ad55096b857e7c24bd8cfb05",
  "last_change": {
-  "added": 13,
-  "removed": 13,
-  "modified": 4
+  "added": 12,
+  "removed": 7,
+  "modified": 6
  },
  "sources": {
   "dar": "darglobal.co.uk (crawled)",
